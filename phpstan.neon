@@ -1,0 +1,10 @@
+includes:
+    - vendor/larastan/larastan/extension.neon
+
+parameters:
+    paths:
+        - app/
+        - bootstrap/app.php
+        - routes/
+    # Niveau élevé dès le départ : plus facile à maintenir qu'à rattraper.
+    level: 6
