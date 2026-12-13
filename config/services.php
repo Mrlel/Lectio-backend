@@ -35,4 +35,12 @@ return [
         ],
     ],
 
+    // Pré-remplissage des fiches par ISBN (gratuit, sans clé, facultatif).
+    'open_library' => [
+        'actif' => env('OPEN_LIBRARY_ACTIF', true),
+        'url' => env('OPEN_LIBRARY_URL', 'https://openlibrary.org'),
+        'couvertures' => env('OPEN_LIBRARY_COUVERTURES', true),
+        'couvertures_url' => env('OPEN_LIBRARY_COUVERTURES_URL', 'https://covers.openlibrary.org'),
+    ],
+
 ];

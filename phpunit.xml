@@ -25,10 +25,21 @@
         <env name="CACHE_STORE" value="array"/>
         <!-- Tests sur MySQL (contraintes CHECK, clés composites, FULLTEXT) : base dédiée. -->
         <env name="DB_CONNECTION" value="mysql"/>
+        <!-- Adresses de développement : les tests ne dépendent pas du .env de déploiement. -->
+        <env name="APP_URL" value="http://localhost:5173"/>
+        <env name="FRONTEND_URL" value="http://localhost:5173"/>
+        <env name="SANCTUM_STATEFUL_DOMAINS" value="localhost:5173,127.0.0.1:5173"/>
+        <!-- Base MySQL locale dédiée aux tests (Laragon : root sans mot de passe).
+             Ne jamais réutiliser les identifiants du .env (hébergement). -->
+        <env name="DB_HOST" value="127.0.0.1"/>
+        <env name="DB_PORT" value="3306"/>
         <env name="DB_DATABASE" value="lectio_test"/>
+        <env name="DB_USERNAME" value="root"/>
+        <env name="DB_PASSWORD" value=""/>
         <env name="DB_URL" value=""/>
         <env name="MAIL_MAILER" value="array"/>
         <env name="QUEUE_CONNECTION" value="sync"/>
+        <env name="OPEN_LIBRARY_COUVERTURES" value="false"/>
         <env name="SESSION_DRIVER" value="array"/>
         <env name="PULSE_ENABLED" value="false"/>
         <env name="TELESCOPE_ENABLED" value="false"/>

@@ -22,3 +22,10 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+
+# Interface React publiée par « npm run publier » (frontend) : produite, non versionnée.
+/public/spa.html
+/public/assets
+/public/pdfjs
+/public/accueil
+/public/favicon.svg

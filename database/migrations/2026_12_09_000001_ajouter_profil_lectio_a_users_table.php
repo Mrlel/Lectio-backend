@@ -6,7 +6,7 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Schema;
 
 /**
- * Colonnes propres à Lectio sur la table native `users`.
+ * Colonnes propres à Lectorum sur la table native `users`.
  */
 return new class extends Migration
 {

@@ -56,11 +56,11 @@ return [
         /*
          * Description rendered on the home page of the API documentation (`/docs/api`).
          */
-        'description' => 'API REST de Lectio, plateforme communautaire de carnets de lecture. Authentification SPA par cookies de session (Sanctum) : appeler au préalable GET /sanctum/csrf-cookie.',
+        'description' => 'API REST de Lectorum, plateforme communautaire de carnets de lecture. Authentification SPA par cookies de session (Sanctum) : appeler au préalable GET /sanctum/csrf-cookie.',
     ],
 
     'ui' => [
-        'title' => 'Lectio API',
+        'title' => 'Lectorum API',
     ],
 
     /*
