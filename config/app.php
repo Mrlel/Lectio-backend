@@ -58,7 +58,7 @@ return [
     | URL publique de la SPA React : utilisée dans les liens envoyés par e-mail
     | (réinitialisation du mot de passe, invitations) et les redirections.
     */
-    'frontend_url' => env('FRONTEND_URL', 'https://lectorum-three.vercel.app'),
+    'frontend_url' => env('FRONTEND_URL', 'https://lectorum.cent4a-global.com'),
 
     /*
     |--------------------------------------------------------------------------

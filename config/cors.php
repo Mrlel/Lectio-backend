@@ -12,7 +12,7 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => [rtrim((string) env('FRONTEND_URL', 'https://lectorum-three.vercel.app'), '/')],
+    'allowed_origins' => [rtrim((string) env('FRONTEND_URL', 'https://lectorum.cent4a-global.com'), '/')],
 
     'allowed_origins_patterns' => [],
 

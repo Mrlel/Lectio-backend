@@ -28,6 +28,12 @@ it('refuse l\'accès à l\'utilisateur connecté sans authentification', functio
         ->assertExactJson(['message' => 'Authentification requise.']);
 });
 
+it('répond 401 en JSON quand une adresse de l’API est ouverte dans le navigateur', function () {
+    $this->get('/api/v1/goals', ['Accept' => 'text/html'])
+        ->assertUnauthorized()
+        ->assertExactJson(['message' => 'Authentification requise.']);
+});
+
 it('renvoie un 404 générique sans détail interne', function () {
     $this->getJson('/api/v1/route-inexistante')
         ->assertNotFound()

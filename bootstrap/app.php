@@ -45,7 +45,10 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         // Authentification SPA par cookies de session (Sanctum) + protection CSRF.
         $middleware->statefulApi();
-        // Derrière le relais de Vercel : IP réelle du lecteur (voir ProxyDeConfiance).
+        // Pas de page de connexion côté Laravel (elle est dans la SPA) : sans cela, une
+        // adresse d'API ouverte dans le navigateur échoue en 500 au lieu de répondre 401.
+        $middleware->redirectGuestsTo(fn () => null);
+        // Derrière un relais déclaré : IP réelle du lecteur (voir ProxyDeConfiance).
         $middleware->replace(TrustProxies::class, ProxyDeConfiance::class);
         $middleware->throttleApi('api');
         $middleware->append(EnTetesSecurite::class);
