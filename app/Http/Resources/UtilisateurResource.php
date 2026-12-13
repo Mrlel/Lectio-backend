@@ -7,7 +7,7 @@ use Illuminate\Http\Request;
 use Illuminate\Http\Resources\Json\JsonResource;
 
 /**
- * Représentation JSON de l'utilisateur connecté.
+ * Profil complet de l'utilisateur connecté (jamais exposé à d'autres utilisateurs).
  *
  * @mixin User
  */
@@ -21,8 +21,14 @@ class UtilisateurResource extends JsonResource
         return [
             'id' => $this->id,
             'nom' => $this->name,
+            'pseudo' => $this->pseudo,
             'email' => $this->email,
             'email_verifie' => $this->hasVerifiedEmail(),
+            'biographie' => $this->biographie,
+            'photo_url' => $this->photoUrl(),
+            'langue' => $this->langue,
+            'fuseau_horaire' => $this->fuseau_horaire,
+            'est_super_admin' => $this->estSuperAdmin(),
             'cree_le' => $this->created_at?->toIso8601String(),
         ];
     }

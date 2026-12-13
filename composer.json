@@ -2,7 +2,7 @@
     "$schema": "https://getcomposer.org/schema.json",
     "name": "lectio/backend",
     "type": "project",
-    "description": "API REST de Lectio, plateforme communautaire de carnets de lecture.",
+    "description": "API REST de Lectorum, plateforme communautaire de carnets de lecture.",
     "keywords": [
         "lectio",
         "laravel",
@@ -13,7 +13,6 @@
         "php": "^8.3",
         "dedoc/scramble": "^0.13.55",
         "intervention/image": "^4.4",
-        "laravel/fortify": "^1.45",
         "laravel/framework": "^13.0",
         "laravel/sanctum": "^4.0",
         "laravel/tinker": "^3.0"

@@ -29,7 +29,8 @@ class EnTetesSecurite
         $entetes->set('Permissions-Policy', 'camera=(), microphone=(), geolocation=(), payment=()');
         $entetes->set('Cross-Origin-Opener-Policy', 'same-origin');
 
-        if (! $request->is('docs/*')) {
+        // La page de l'interface fixe sa propre politique (scripts et styles du domaine).
+        if (! $request->is('docs/*') && ! $entetes->has('Content-Security-Policy')) {
             $entetes->set('Content-Security-Policy', "default-src 'none'; frame-ancestors 'none'; base-uri 'none'; form-action 'self'");
         }
 

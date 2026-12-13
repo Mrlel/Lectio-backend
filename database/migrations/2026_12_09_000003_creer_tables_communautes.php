@@ -71,7 +71,7 @@ return new class extends Migration
 
             $table->foreign('role_id')->references('id')->on('roles')->cascadeOnDelete();
             $table->foreign('permission_id')->references('id')->on('permissions')->cascadeOnDelete();
-            $table->unique(['communaute_id', 'role_id', 'permission_id']);
+            $table->unique(['communaute_id', 'role_id', 'permission_id'], 'permissions_communaute_unique');
         });
 
         if (DB::getDriverName() === 'mysql') {
